@@ -3,8 +3,9 @@
     Alejandro (@Alenfedri) - makes things, some of them even work!
 
 ## DETAILS
+
 ![Universidad de Cádiz](https://img.shields.io/badge/UCA-Escuela_Superior_de_Ingenier%C3%ADa-005A8B?style=flat-square)
-    📚 CS/CE
+![Universidad de Cádiz](https://img.shields.io/badge/CS//CE-F05A8B?style=flat-square)
 
 ## DESCRIPTION
     Hello, I am CS/CE undergrad with the mininum idea of how this world works, still passionate about it tho.
@@ -20,7 +21,11 @@
 
 ### 🧰 Hard-skills
 
-`C++` · `C` · `Java` · `Python` · `Arduino`
+![C++](https://img.shields.io/badge/C++-005A8B?style=flat-square)
+![C](https://img.shields.io/badge/C-007A8C?style=flat-square)
+![Arduino](https://img.shields.io/badge/Arduino-002A8C?style=flat-square)
+![Python](https://img.shields.io/badge/Python-D9DE00?style=flat-square)
+![Java](https://img.shields.io/badge/Java-DE8900?style=flat-square)
 
 ### 📦 Things on the garage
 
