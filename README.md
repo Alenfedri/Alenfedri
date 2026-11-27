@@ -2,15 +2,15 @@
   <img src="assets/playa-pixel.gif" width="720" alt="Playa pixelada" />
 </p>
 
-## INTRODUCTION
+## 🌴INTRODUCTION
     Alejandro (@Alenfedri) - makes things, some of them even work!
 
-## DETAILS
+## 🌞DETAILS
 
-![Universidad de Cádiz](https://img.shields.io/badge/UCA-Escuela_Superior_de_Ingenier%C3%ADa-005A8B?style=flat-square)
-![Universidad de Cádiz](https://img.shields.io/badge/CS//CE-F05A8B?style=flat-square)
+🎓![Universidad de Cádiz](https://img.shields.io/badge/UCA-Escuela_Superior_de_Ingenier%C3%ADa-005A8B?style=flat-square)
+📚![Universidad de Cádiz](https://img.shields.io/badge/GII-F05A8B?style=flat-square)
 
-## DESCRIPTION
+## 🤑DESCRIPTION
     Hello, I am CS/CE undergrad with the mininum idea of how this world works, still passionate about it tho.
     I am interested in learning AI combined with robotics, and maybe one day, understand it!
     Dominate AI before AI dominates you!
@@ -22,7 +22,7 @@
 - Breaking arduinos
 - Reading (not really)
 
-### 🧰 Hard-skills
+### 🧰🥶🥶 Hard-skills
 
 ![C++](https://img.shields.io/badge/C++-005A8B?style=flat-square)
 ![C](https://img.shields.io/badge/C-007A8C?style=flat-square)
