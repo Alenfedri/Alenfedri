@@ -1,13 +1,12 @@
 
-NAME
+## INTRODUCTION
     Alejandro (@Alenfedri) - makes things, some of them even work!
 
-DETAILS
-    🟥🟨🟥 Spain
+## DETAILS
 ![Universidad de Cádiz](https://img.shields.io/badge/UCA-Escuela_Superior_de_Ingenier%C3%ADa-005A8B?style=flat-square)
     📚 CS/CE
 
-DESCRIPTION
+## DESCRIPTION
     Hello, I am CS/CE undergrad with the mininum idea of how this world works, still passionate about it tho.
     I am interested in learning AI combined with robotics, and maybe one day, understand it!
     Dominate AI before AI dominates you!
