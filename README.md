@@ -1,16 +1,44 @@
-## Hi there 👋
+```
+NAME
+    Alejandro (@Alenfedri) - makes things, some of them even work!
 
-<!--
-**Alenfedri/Alenfedri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DETAILS
+    🟥🟨🟥 España
+    🎓 Escuela Superior de Ingeniería (ESI), Universidad de Cádiz (UCA)
+    📚 CS/CE
 
-Here are some ideas to get you started:
+DESCRIPTION
+    Hello, I am CS/CE undergrad with the mininum idea of how this world works, still passionate about it tho.
+    I am interested in learning AI combined with robotics, and maybe one day, understand it!
+    Dominate AI before AI dominates you!
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔨 Now
+
+- Building **[nombre del proyecto](https://github.com/Alenfedri/PINF-Athenea)**: app to process vital data from an IoT BLE device called VitaBand.
+- Breaking arduinos
+- Reading (not really)
+
+### 🧰 Hard-skills
+
+`C++` · `C` · `Java` · `Python` · `Arduino`
+
+### 📦 Things on the garage
+
+☀️                      ☁️           ☁️           ☁️  ☁️          ☁️         ☁️  ☁️
+        🦅                    ☁️                              ☁️       ☁️
+                      🌵            🦅                                         🦅
+   🌵        🐪      🏜️           🌵                      🐪        🌵           🌵
+🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
+🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
+
+### 🤷 Unpopular opinions
+
+- I dislike orange juice
+- Sunrise > Sunset
+
+### 📫 Contacto
+
+[email](alexnufe2006@gmail.com) · [linkedin](wip)
+
+<sub>Last update of this README: the last.</sub>
