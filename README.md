@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/playa-pixel.gif" width="480" alt="Playa pixelada" />
+  <img src="assets/playa-pixel.gif" width="720" alt="Playa pixelada" />
 </p>
 
 ## INTRODUCTION
