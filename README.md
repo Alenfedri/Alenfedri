@@ -15,7 +15,7 @@ DESCRIPTION
 
 ### 🔨 Now
 
-- Building **[nombre del proyecto](https://github.com/Alenfedri/PINF-Athenea)**: app to process vital data from an IoT BLE device called VitaBand.
+- Building **[Vitaband App](https://github.com/Alenfedri/PINF-Athenea)**: app to process vital data from an IoT BLE device called VitaBand.
 - Breaking arduinos
 - Reading (not really)
 
@@ -25,12 +25,12 @@ DESCRIPTION
 
 ### 📦 Things on the garage
 
-☀️                      ☁️           ☁️           ☁️  ☁️          ☁️         ☁️  ☁️
-        🦅                    ☁️                              ☁️       ☁️
-                      🌵            🦅                                         🦅
-   🌵        🐪      🏜️           🌵                      🐪        🌵           🌵
-🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
-🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
+☀️                      ☁️           ☁️           ☁️  
+        🦅                    ☁️                         
+                      🌵            🦅                   
+   🌵        🐪      🏜️           🌵                     
+🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
+🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
 
 ### 🤷 Unpopular opinions
 
