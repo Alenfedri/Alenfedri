@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/playa-pixel.gif" width="480" alt="Playa pixelada" />
+</p>
 
 ## INTRODUCTION
     Alejandro (@Alenfedri) - makes things, some of them even work!
